@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+  <header class="bg-[#74C69D]">
+    <div>
+      <nav class="container mx-auto px-[130px] flex justify-between items-center pt-[35px]">
+        <img src="./main_logo.svg" alt="Logo" />
+        <ul class="md:flex gap-3 text-white text-lg hidden">
+          <li>
+            <a class="hover:text-blue-400" href="#">Home</a>
+          </li>
+          <li>
+            <a class="hover:text-blue-400" href="./portfolio/portfolio.html">Portfolio</a>
+          </li>
+          <li>
+            <a class="hover:text-blue-400" href="./servises/servises.html">Services</a>
+          </li>
+          <li>
+            <a class="hover:text-blue-400" href="./contact/contact.html">Contact</a>
+          </li>
+        </ul>
+        <div class="cursor-pointer md:hidden">
+          <button id="openBtn">
+            <svg width="35" height="36" viewBox="0 0 35 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M5.46875 26.75C5.46875 26.4599 5.58398 26.1817 5.7891 25.9766C5.99422 25.7715 6.27242 25.6562 6.5625 25.6562H28.4375C28.7276 25.6562 29.0058 25.7715 29.2109 25.9766C29.416 26.1817 29.5312 26.4599 29.5312 26.75C29.5312 27.0401 29.416 27.3183 29.2109 27.5234C29.0058 27.7285 28.7276 27.8438 28.4375 27.8438H6.5625C6.27242 27.8438 5.99422 27.7285 5.7891 27.5234C5.58398 27.3183 5.46875 27.0401 5.46875 26.75ZM5.46875 18C5.46875 17.7099 5.58398 17.4317 5.7891 17.2266C5.99422 17.0215 6.27242 16.9062 6.5625 16.9062H28.4375C28.7276 16.9062 29.0058 17.0215 29.2109 17.2266C29.416 17.4317 29.5312 17.7099 29.5312 18C29.5312 18.2901 29.416 18.5683 29.2109 18.7734C29.0058 18.9785 28.7276 19.0938 28.4375 19.0938H6.5625C6.27242 19.0938 5.99422 18.9785 5.7891 18.7734C5.58398 18.5683 5.46875 18.2901 5.46875 18ZM5.46875 9.25C5.46875 8.95992 5.58398 8.68172 5.7891 8.4766C5.99422 8.27148 6.27242 8.15625 6.5625 8.15625H28.4375C28.7276 8.15625 29.0058 8.27148 29.2109 8.4766C29.416 8.68172 29.5312 8.95992 29.5312 9.25C29.5312 9.54008 29.416 9.81828 29.2109 10.0234C29.0058 10.2285 28.7276 10.3438 28.4375 10.3438H6.5625C6.27242 10.3438 5.99422 10.2285 5.7891 10.0234C5.58398 9.81828 5.46875 9.54008 5.46875 9.25Z"
+                fill="white" />
+            </svg>
+          </button>
+        </div>
+        <div id="mobileMenu" class="fixed inset-0 hidden bg-[#538f71] backdrop-blur-sm md:hidden">
+          <div class="absolute right-5 top-5">
+            <button id="closeBtn"
+              class="w-10 h-10 hover:bg-white/10 rounded-md flex justify-center items-center cursor-pointer ">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="white" class="w-7 h-7">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+          <ul class="flex flex-col gap-3 text-white text-lg justify-center h-[50vh] items-center">
+            <li>
+              <a class="hover:text-blue-400" href="#">Home</a>
+            </li>
+            <li>
+              <a class="hover:text-blue-400" href="./portfolio/portfolio.html">Portfolio</a>
+            </li>
+            <li>
+              <a class="hover:text-blue-400" href="./servises/servises.html">Services</a>
+            </li>
+            <li>
+              <a class="hover:text-blue-400" href="./contact/contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <section>
+      <div class="grid lg:grid-cols-2 gap-12 container mx-auto lg:items-center sm:pt-10 sm:pb-20 pt-10 pb-10 px-6">
+        <div class="flex flex-col gap-3 lg:order-1 order-2">
+          <h3 class="font-['Work_Sans'] font-bold text-[16px] leading-[125%] tracking-[5px] uppercase text-white">WELCOME</h3>
+          <h1 class="max-w-[416px] font-['Crimson_Text'] font-bold text-[28px] leading-[125%] tracking-[0px] text-white">Lorem ipsum dolor sit amet consectetur </h1>
+          <p class="max-w-[416px] font-['Work_Sans'] font-normal text-[15px] leading-[125%] tracking-[0px] text-white">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit nemo hic quos, ab, dolor aperiam nobis
+            cum est eos error ipsum, voluptate culpa nesciunt delectus iste?
+          </p>
+          <button class="border-none w-[170px] h-12 rounded bg-white hover:bg-[#f5f5f5]">
+            Explore
+          </button>
+        </div>
+        <div class="lg:order-2 order-1">
+          <img src="./main-image.png" alt="Main image">
+        </div>
+      </div>
+    </section>
+  </header>
+  <main>
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto text-center">
+        <p class="text-green-600 uppercase tracking-[0.2em] text-[16px] font-semibold">Partners</p>
+        <h2 class="text-[40px] font-bold mt-2">Lorem Ipsum Dolor</h2>
+        <p class="text-[20px] text-gray-600 mt-3">Lorem ipsum, dolor sit amet consectetur <br> adipisicing elit.</p>
+
+        <div
+          class="hidden lg:grid items-center justify-center mt-[55px] grid-cols-[153px_211px_161px_197px_167px] grid-rows-[50px] gap-x-[68px] gap-y-0">
+          <div class="col-start-1 col-end-2 row-start-1 row-end-2">
+            <img src="./google.svg" alt="Google" class="h-10">
+          </div>
+          <div class="col-start-2 col-end-3 row-start-1 row-end-2">
+            <img src="./microsoft.svg" alt="Microsoft" class="h-10">
+          </div>
+          <div class="col-start-3 col-end-4 row-start-1 row-end-2">
+            <img src="./airbnb.svg" alt="Airbnb" class="h-10">
+          </div>
+          <div class="col-start-4 col-end-5 row-start-1 row-end-2">
+            <img src="./facebook.svg" alt="Facebook" class="h-10">
+          </div>
+          <div class="col-start-5 col-end-6 row-start-1 row-end-2">
+            <img src="./spotify.svg" alt="Spotify" class="h-10">
+          </div>
+        </div>
+
+        <div
+          class="grid grid-cols-[200px] grid-rows-[repeat(5,50px)] gap-x-0 gap-y-[40px] items-center justify-center mt-[55px] lg:hidden">
+          <div class="col-start-1 col-end-2 row-start-1 row-end-2 px-6">
+            <img src="./google.svg" alt="Google" class="h-10">
+          </div>
+          <div class="col-start-1 col-end-2 row-start-2 row-end-3 px-6">
+            <img src="./microsoft.svg" alt="Microsoft" class="h-10">
+          </div>
+          <div class="col-start-1 col-end-2 row-start-3 row-end-4 px-6">
+            <img src="./airbnb.svg" alt="Airbnb" class="h-10">
+          </div>
+          <div class="col-start-1 col-end-2 row-start-4 row-end-5 px-6">
+            <img src="./facebook.svg" alt="Facebook" class="h-10">
+          </div>
+          <div class="col-start-1 col-end-2 row-start-5 row-end-6 px-6">
+            <img src="./spotify.svg" alt="Spotify" class="h-10">
+          </div>
+        </div>
+
+
+
+        <div class="mt-10">
+          <button class="bg-black text-white px-6 py-2 rounded-md font-medium hover:bg-gray-800 transition">
+            Learn More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center px-4">
+
+        <div class="flex justify-center">
+          <img src="./section2.svg" alt="Illustration" class="w-full max-w-md">
+        </div>
+
+        <div class="text-left">
+          <h3 class="text-[clamp(0.625rem, -11.111vw + 1.931rem, 1rem)] font-bold leading-snug">Lorem ipsum dolor sit
+            met consectetur</h3>
+          <p class="text-gray-600 mt-4 text-[clamp(1rem, 0vw + 1rem, 1rem)] leading-relaxed">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit nemo hic quos, ab,
+            dolor aperiam nobis cum est esos error ipsum, voluptate culpa nesciunt delectus iste?
+          </p>
+          <button class="mt-6 bg-black text-white px-6 py-2 rounded-md font-medium hover:bg-gray-800 transition">
+            Learn More
+          </button>
+        </div>
+
+      </div>
+    </section>
+    <section class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+        <div class="flex justify-center order-1 md:order-2">
+          <img src="./sec3.svg" alt="Illustration"
+            class="w-full max-w-md md:max-w-lg">
+        </div>
+
+        <div class="order-2 md:order-1">
+          <h2 class="text-[clamp(0.625rem, -11.111vw + 1.931rem, 1rem)] md:text-4xl font-bold text-gray-800 mb-4">
+            Lorem ipsum dolor sit amet consectetur
+          </h2>
+          <p class="text-gray-600 mb-6 text-[clamp(1rem, 0vw + 1rem, 1rem)]">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+            Suscipit nemo hic quos, ab, dolor aperiam nobis cum est eos
+            error ipsum, voluptate culpa nesciunt delectus iste?
+          </p>
+          <button class="px-6 py-3 bg-gray-900 text-white rounded-lg shadow hover:bg-gray-800 transition">
+            Learn More
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="py-16 bg-white">
+      <div class="text-center mb-12">
+        <p class="text-green-500 uppercase tracking-widest font-medium">Team</p>
+        <h2 class="text-3xl font-bold text-gray-800 mt-2">Our Talents</h2>
+        <p class="mt-4 text-gray-500 max-w-xl mx-auto">
+          Lorem ipsum, dolor sit amet consectetur <br />
+          Suscipit nemo hic quos, ab,
+        </p>
+      </div>
+
+      <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-6">
+        <div class="bg-white rounded-xl shadow-md p-6 text-center">
+          <img src="./per1.svg" alt="Peg Legge" class="mx-auto mb-4 w-24 h-24 rounded-full">
+          <h3 class="text-lg font-semibold text-gray-800">Peg Legge</h3>
+          <p class="text-gray-500 text-sm uppercase tracking-wide">CEO</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6 text-center">
+          <img src="./per2.svg" alt="Richard Guerra" class="mx-auto mb-4 w-24 h-24 rounded-full">
+          <h3 class="text-lg font-semibold text-gray-800">Richard Guerra</h3>
+          <p class="text-gray-500 text-sm uppercase tracking-wide">CTO</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6 text-center">
+          <img src="./per3.svg" alt="Alexandra Stolz" class="mx-auto mb-4 w-24 h-24 rounded-full">
+          <h3 class="text-lg font-semibold text-gray-800">Alexandra Stolz</h3>
+          <p class="text-gray-500 text-sm uppercase tracking-wide">Designer</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6 text-center">
+          <img src="./per4.svg" alt="Janet Bray" class="mx-auto mb-4 w-24 h-24 rounded-full">
+          <h3 class="text-lg font-semibold text-gray-800">Janet Bray</h3>
+          <p class="text-gray-500 text-sm uppercase tracking-wide">Developer</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <button class="px-6 py-3 bg-gray-900 text-white rounded-lg shadow hover:bg-gray-800 transition">
+          View Team
+        </button>
+      </div>
+    </section>
+
+
+  </main>
+  <footer class="bg-[#74C69D] py-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between px-6 text-white">
+
+      <div class="flex space-x-5 mb-4 md:mb-0">
+        <a href="#" class="hover:text-gray-200"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="hover:text-gray-200"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="hover:text-gray-200"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="hover:text-gray-200"><i class="fab fa-pinterest"></i></a>
+        <a href="#" class="hover:text-gray-200"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="hover:text-gray-200"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="hover:text-gray-200"><i class="fab fa-youtube"></i></a>
+      </div>
+
+      <p class="text-sm">&copy; Start, 2022. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menu = document.getElementById("mobileMenu")
+    const openBtn = document.getElementById("openBtn")
+    const closeBtn = document.getElementById("closeBtn")
+    if (menu && openBtn && closeBtn) {
+      openBtn.addEventListener("click", () => {
+        menu.classList.remove("hidden")
+      })
+      closeBtn.addEventListener("click", () => {
+        menu.classList.add("hidden")
+      })
+    }
+  </script>
+</body>
+
+</html>
